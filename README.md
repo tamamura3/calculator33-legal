@@ -1,0 +1,3 @@
+- Home: `https://tamamura3.github.io/calculator33-legal/`
+- 利用規約: `https://tamamura3.github.io/calculator33-legal/terms.html`
+- プライバシーポリシー: `https://tamamura3.github.io/calculator33-legal/privacy.html`
